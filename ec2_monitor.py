@@ -1,4 +1,3 @@
-
 import boto3
 
 # Connect to AWS EC2
